@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key><string>拾放</string>
+  <key>CFBundleDisplayName</key><string>拾放</string>
+  <key>CFBundleExecutable</key><string>DropShelf</string>
+  <key>CFBundleIdentifier</key><string>local.shifang.DropShelf</string>
+  <key>CFBundleIconFile</key><string>ShelfPocket</string>
+  <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleVersion</key><string>2</string>
+  <key>CFBundleShortVersionString</key><string>1.1.0</string>
+  <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+  <key>LSMinimumSystemVersion</key><string>14.0</string>
+  <key>LSUIElement</key><true/>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSPrincipalClass</key><string>NSApplication</string>
+  <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+  <key>NSPasteboardUsageDescription</key><string>只有选择粘贴时，拾放才会读取剪贴板中的文件、图片、文字或链接。</string>
+  <key>CFBundleDocumentTypes</key>
+  <array>
+    <dict>
+      <key>CFBundleTypeName</key><string>文件和文件夹</string>
+      <key>CFBundleTypeRole</key><string>Viewer</string>
+      <key>LSHandlerRank</key><string>Alternate</string>
+      <key>LSItemContentTypes</key>
+      <array><string>public.item</string><string>public.data</string><string>public.folder</string><string>public.directory</string><string>public.content</string></array>
+    </dict>
+  </array>
+  <key>NSServices</key>
+  <array>
+    <dict>
+      <key>NSMenuItem</key><dict><key>default</key><string>将文件加入拾放</string></dict>
+      <key>NSMessage</key><string>addToShelf</string>
+      <key>NSPortName</key><string>拾放</string>
+      <key>NSRequiredContext</key><dict/>
+      <key>NSSendTypes</key><array><string>public.file-url</string><string>NSFilenamesPboardType</string></array>
+    </dict>
+    <dict>
+      <key>NSMenuItem</key><dict><key>default</key><string>将所选内容加入拾放</string></dict>
+      <key>NSMessage</key><string>addToShelf</string>
+      <key>NSPortName</key><string>拾放</string>
+      <key>NSRequiredContext</key><dict/>
+      <key>NSSendTypes</key>
+      <array><string>public.utf8-plain-text</string><string>public.plain-text</string><string>NSStringPboardType</string><string>public.rtf</string><string>public.url</string><string>public.png</string><string>public.tiff</string></array>
+    </dict>
+  </array>
+</dict>
+</plist>

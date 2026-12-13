@@ -1,0 +1,17 @@
+.DS_Store
+.build/
+build/
+DerivedData/
+*.app/
+*.dSYM/
+*.zip
+*.dmg
+*.log
+*.xcuserstate
+.env
+.env.*
+*.p12
+*.pem
+*.key
+Shelf.plist
+Attachments/
